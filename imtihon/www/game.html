@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            text-align: center;
+            background-color: rgb(255, 255, 255);
+            height: 100px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        body {
+            background-color: rgb(44, 101, 154);
+  
+        }
+
+        .list {
+            background-color: #fff;
+            margin-bottom: 10px;
+        }
+        section{
+            width: 700px;
+            height: 400px;
+            border-radius: 10px;
+            background-color: #fff;
+            margin-left: 500px;
+            padding-bottom: 20px;
+        }
+        p{
+            background-color: aquamarine;
+            width: 600px;
+            height: 50PX;
+            padding: 5px;
+            border-radius: 10px;
+font-weight: bold;
+font-size: 20px;
+align-items: center
+        }
+        .h1{
+            margin-left: 34px;  
+            padding: 10px;
+        }
+        .bmw{
+            background-color: #fcbf81;
+            width: 200px;
+            height: 50px;
+            border-radius: 7px;
+            list-style: none;
+            margin: 10px;
+            align-items: center;
+            text-align: center;
+        }
+        input{
+            width: 250px;
+            height: 50px;
+            border-radius: 30px;
+            color: #000000;
+            font-size: 20px;
+            margin-left: 100px;
+        }
+button{
+      width: 100px;
+            height: 50px;
+            border-radius: 30px;
+            color: #fff;
+            background-color: rgb(54, 54, 228);
+            border: none;
+            margin-left: 20px;
+
+}
+body.dark {
+    background-color: #ccc697;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>mening shaxsiy sahifam</h1>
+        <h4>xush kelibsiz <span id="nav"></span></h4>
+    </header>
+    <section>
+        <h1 class="h1"> 👨Shaxsiy malumotlar</h1>
+        <ul class="list">
+            <p>ism: <span id="ism"></span></p>
+            <p>yosh: <span id="yosh"></span></p>
+            <p>maktab: <span id="maktab"></span></p>
+            <p>sevimli fan: <span id="s_fan"></span></p>
+        </ul>
+    </section>
+    <br><br>
+    <section>
+        <h1 class="h1">Sevimli o'yinlar</h1>
+        <ul class=" ullist">
+            <DIV style="display: flex;gap: 20px;">
+            <li class="bmw">⚒️ Minecraft</li>
+            <li class="bmw">🏃‍♂️ Roblox</li>
+            <li class="bmw">🎪Among Us</li>
+            </DIV>
+
+            <li class="bmw">⚔️ Fortnite</li>
+        </ul>
+        <input type="text" id="input">
+        <button class="R" onclick="btn()">qo'shish</button>
+    </section>
+    <br><br>
+
+    <Section>
+        <h1>interaktiv Tugmalar</h1>
+        <div class="quti">
+<button onclick="es()">salom berish </button>
+<button onclick="latifa()">salom berish </button>
+<button onclick="rang()">salom berish </button>
+<button onclick="es()">salom berish </button>
+</div>
+    </Section>
+    <script>
+    let ul = document.querySelector('.ullist')
+    let input = document.getElementById('input')
+    function btn(){
+let inputValue = input.value;
+ul.innerHTML  += ` <li class="bmw">${inputValue}</li>`
+input.value = ''
+    }
+    function es(){
+        alert("assalomu aleykum")
+    }
+   function latifa(){
+        alert("bir boboy yoshligiga o'lib qopti")
+    }
+       let body = document.body
+
+    function rang(){
+        body.classList.toggle("dark")
+click()
+    }
+
+        // let ism = prompt('ismingizni kiriting')
+        // document.getElementById('ism').textContent = ism
+
+        // let yosh = prompt('yoshingizni kiriting')
+        // document.getElementById('yosh').textContent = yosh
+
+        // let maktab = prompt('maktabingizni kiriting')
+        // document.getElementById('maktab').textContent = maktab
+
+        // let s_fan = prompt('sevimli faningizni  kiriting')
+        // document.getElementById('s_fan').textContent = s_fan
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imtixon</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;700&display=swap');
+
+        body {
+            background-color: #6aa3ff;
+            font-family: "Work Sans", sans-serif;
+
+        }
+
+        header {
+            height: 140px;
+            background-color: #fff;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .quti {
+            width: 700px;
+            background-color: #fff;
+            height: auto;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        ul {
+            padding: 0;
+        }
+
+        .list {
+            width: 600px;
+            height: 30px;
+            background-color: #c1ebe6;
+            margin: 10px auto;
+            list-style: none;
+            padding-left: 10px;
+            display: flex;
+            align-items: center;
+            border-radius: 8px;
+        }
+
+        .btn-small {
+            margin: 5px;
+        }
+
+        .game {
+            display: inline-block;
+            background: #ffe9a9;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 8px;
+        }
+
+        input {
+            padding: 8px;
+            width: 220px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        p {
+            font-size: 20px;
+            margin: 0;
+        }
+
+        .ass {
+            width: 260px;
+            height: 50px;
+            background-color: #eedc79;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            padding: 8px 15px;
+            border: none;
+            background: #2196f3;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .fff {
+            width: 100px;
+            height: 40px;
+            border-radius: 10px;
+            background: #6aa3ff;
+            border: none;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .card {
+            margin-left: 380px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 700px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>☀️ mening shaxsiy sahifam</h1>
+        <p>Xush kelibsiz, Do'stm! ☀️</p>
+    </header>
+
+    <section class="quti">
+        <h1>🤵 Shaxsiy malumotlar</h1>
+        <ul>
+            <li class="list">
+                <p id="ism">ism:</p>
+            </li>
+            <li class="list">
+                <p id="yosh">Yosh:</p>
+            </li>
+            <li class="list">
+                <p id="maktab">Maktab:</p>
+            </li>
+            <li class="list">
+                <p id="fan">Sevimli fan:</p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="card">
+
+        <h3>🎮 Sevimli O'yinlar</h3>
+
+        <div id="games">
+            <span class="game">Minecraft</span>
+            <span class="game">Roblox</span>
+            <span class="game">Among Us</span>
+            <span class="game">Fortnite</span>
+        </div>
+
+        <br><br>
+        <input id="newGame" placeholder="Yangi o'yin nomini kiriting...">
+        <button onclick="addGame()">Qo'shish</button>
+
+        <br><br>
+        <button onclick="randomGame()">Tasodifiy O'yin</button>
+
+
+    </section>
+
+
+    <section class="quti">
+        <h3>⚙️ Interaktiv Tugmalar</h3>
+
+        <button class="btn-small" onclick="sayHello()">Salom Aytish</button>
+        <button class="btn-small" onclick="sayJoke()">Latifa Aytish</button>
+        <button class="btn-small" onclick="changeColor()">Rang O'zgartirish</button>
+    </section>
+    <script>
+        let ism = prompt("Ismingizni kiriting:");
+        let yosh = prompt("Yoshingizni kiriting:");
+        let maktab = prompt("Maktabingizni kiriting:");
+        let fan = prompt("Sevimli fanningizni kiriting:");
+        if (ism) document.getElementById("ism").textContent = `Ism: ${ism}`;
+        if (yosh) document.getElementById("yosh").textContent = `Yosh: ${yosh}`;
+        if (maktab) document.getElementById("maktab").textContent = `Maktab: ${maktab}`;
+        if (fan) document.getElementById("fan").textContent = `Sevimli fan: ${fan}`;
+
+        function addGame() {
+            let game = document.getElementById("newGame").value;
+            if (game.trim() === "") {
+                alert("O'yin nomini kiriting!");
+                return;
+            }
+
+            let span = document.createElement("span");
+            span.className = "game";
+            span.textContent = game;
+
+            document.getElementById("games").appendChild(span);
+            document.getElementById("newGame").value = "";
+        }
+        function randomGame() {
+            let items = document.querySelectorAll(".game");
+            let rand = Math.floor(Math.random() * items.length);
+            alert("Tasodifiy oyin: " + items[rand].textContent);
+        }
+
+        function sayHello() {
+            alert("Assalomu alaykum! 😊");
+        }
+
+        function sayJoke() {
+            alert("Latifa: Kompyuter nima uchun sovqotmaydi? Chunki uning 'Windows'i bor! 😂");
+        }
+
+
+    </script>
+
+</body>
+
+</html>

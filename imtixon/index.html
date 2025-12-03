@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imtihon</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        section {
+            width: 800px;
+            height: 100% auto;
+            border: 1px solid rgb(190, 190, 190);
+            background-color: rgb(19, 18, 18);
+            border-radius: 10px;
+            margin-bottom: 30px;
+
+        }
+        button:hover{
+            transform: scale(1.1);
+            transition: 4ms;
+            box-shadow: 0px 1px 2px 2px rgb(42, 41, 41);
+        }
+        .quti:hover{
+             transform: scale(01.1);
+            transition: 0ms;
+            box-shadow: 2px 2px 10px rgb(0, 120, 189);
+            
+        }
+        section:hover{
+            box-shadow: 2px 2px 10px rgb(0, 120, 189);
+ transform: scale(1.0.1);
+            transition: 4ms;
+        }
+
+        .att {
+            align-items: center;
+            display: flex;
+            justify-content: space-between;
+            padding: none;
+            width: 600px;
+            height: 50px;
+            border: 1px solid rgb(0, 86, 206);
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+
+        #list2 {
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+
+        #chiziq {
+            width: 700px;
+            height: 2px;
+            background-color: aliceblue;
+            margin-left: 40px;
+            border-radius: 10px;
+            background-color: blue;
+
+        }
+
+        h2 {
+            margin-left: 40px;
+
+        }
+
+        span {
+            color: blue;
+            font-style: 20px;
+            background-color: rgb(35, 35, 36);
+            border-radius: 4px;
+        }
+
+        .quti {
+            margin: 20px;
+            height: 40px;
+            border: 1px solid rgb(67, 67, 67);
+            border-radius: 10px;
+            background-color: black;
+        }
+
+        body.dark {
+            background-color: rgb(28, 28, 28);
+        }
+
+        body.dark section {
+            background-color: rgb(22, 22, 22);
+        }
+
+        button {
+            margin: 30px;
+            width: 200px;
+            height: 50px;
+            border-radius: 10px;
+            border: none;
+            font-weight: 700;
+            color: aliceblue;
+
+
+        }
+
+        input {
+            width: 350px;
+            height: 40px;
+            background-color: black;
+            border-radius: 6px;
+            border: 2px solid rgb(75, 75, 75);
+            color: rgb(255, 255, 255);
+
+        }
+
+        #input {
+            width: 450px;
+            margin-left: 10px;
+        }
+
+        .intab {
+            display: flex;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .kal {
+            width: 70px;
+            height: 65px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .ttt {
+            margin: 10px;
+            margin: 0;
+            width: 100px;
+            height: 30px;
+        }
+
+        #natija {
+            width: 700px;
+            text-align: center;
+            height: 40px;
+            background-color: black;
+            border-radius: 6px;
+            border: 2px solid rgb(75, 75, 75);
+            color: rgb(255, 255, 255);
+            margin-left: 40px;
+
+        }
+
+        .btnn {
+            width: 1000% auto;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Mening shaxsiy sahifam</h1>
+    <section style="margin: 20px;">
+        <h2>Men haqimda</h2>
+        <div id="chiziq"></div>
+        <ul id="lest">
+            <p>ismim:<span id="ism">ali</span></p>
+            <p>yoshim:<span id="yosh">17</span></p>
+            <p>sevimli rangim:<span id="rang">rang</span></p>
+
+        </ul>
+    </section>
+    <section>
+        <h2>Sevimli o'yinlarim</h2>
+        <div id="chiziq"></div>
+        <ul class="quti">
+            <p style="margin: 10px;">futbol</p>
+
+
+        </ul>
+        <ul class="quti">
+            <p style="margin: 10px;">shaxmat</p>
+
+
+        </ul>
+        <ul class="quti">
+            <p style="margin: 10px;">video o'yinlar</p>
+
+
+        </ul>
+
+
+    </section>
+    <section style="display: flex;">
+        <button style="background-color: rgb(42, 42, 230);" onclick="ass()">salom berish</button>
+        <button style="background-color: rgb(112, 9, 176);" onclick="ali()">rang o'zgartirish </button>
+        <button style="background-color: rgb(237, 158, 11);" id="tugma" onclick="add()">ism o'zgartirish </button>
+    </section>
+    <section style="margin: 20px;">
+        <h2>Matematik kalkulyator</h2>
+        <div id="chiziq"></div>
+
+        <div class="intab">
+            <input id="1-input" type="number" placeholder="birinchi raqam">
+            <input id="2-input" type="number" placeholder="ikkinchi raqam">
+        </div>
+        <div class="tugmalar">
+            <button style="background-color: rgb(42, 42, 230); margin-left: 110px;" onclick="qoshish()"
+                class="kal">+</button>
+            <button style="background-color: rgb(112, 9, 176);" onclick="ayirish()" class="kal">-</button>
+            <button style="background-color: rgb(237, 158, 11);" onclick="kopaytirish()" class="kal">*</button>
+            <button style="background-color: rgb(255, 0, 0);" onclick="bolish()" class="kal">/</button>
+        </div>
+        <h1 id="natija"></h1>
+    </section>
+    <section>
+        <h2>Vazifalar ro'yxati</h2>
+        <div id="chiziq"></div>
+        <div>
+            <input type="text" id="input" placeholder="yangi vazifa kiritish">
+            <button class="btnn" id="btn">qo'shish</button>
+
+        </div>
+        <ul id="list2">
+        </ul>
+            <button style="margin-left: 500px;" class="btnn" onclick="fff()">ochir</button>
+
+    </section>
+
+    <script>
+        function ass() {
+            alert("assalomu aleykum")
+        }
+        function add() {
+            let ism = prompt("Ismingizni kiriting:");
+            if (ism) document.getElementById("ism").textContent = ` ${ism}`;
+
+        }
+        let body = document.body
+        function ali() {    
+            body.classList.toggle("dark")
+        }
+        function qoshish() {
+            const son1 = Number(document.getElementById('1-input').value);
+            const son2 = Number(document.getElementById('2-input').value);
+            const matn = document.getElementById('natija');
+
+            matn.textContent = 'Natija: ' + (son1 + son2);
+        }
+        function ayirish() {
+            const son1 = Number(document.getElementById('1-input').value);
+            const son2 = Number(document.getElementById('2-input').value);
+            const matn = document.getElementById('natija');
+
+            matn.textContent = 'Natija: ' + (son1 - son2);
+        }
+        function kopaytirish() {
+            const son1 = Number(document.getElementById('1-input').value);
+            const son2 = Number(document.getElementById('2-input').value);
+            const matn = document.getElementById('natija');
+
+            matn.textContent = 'Natija: ' + (son1 * son2);
+        }
+        function bolish() {
+            const son1 = Number(document.getElementById('1-input').value);
+            const son2 = Number(document.getElementById('2-input').value);
+            const matn = document.getElementById('natija');
+
+            matn.textContent = 'Natija: ' + (son1 / son2);
+        }
+        const input = document.getElementById('input');
+        const btn = document.getElementById('btn')
+        const list = document.getElementById('list2')
+
+        btn.addEventListener('click', function () {
+            let narsa = input.value;
+            if (narsa === '') {
+                alert('narsa kirit');
+                return;
+            }
+            let div = document.createElement('div')
+
+
+
+            let ali = document.createElement('li')
+            ali.textContent = narsa
+            ali.className = 'att'
+            list.appendChild(ali)
+            input.value = ''
+
+
+
+            let abdu = document.createElement('button')
+            abdu.textContent = "o'chirish"
+            abdu.style.background = 'red'
+            abdu.classList = 'ttt'
+            abdu.style.border = 'none'
+
+            ali.appendChild(abdu)
+
+            abdu.onclick = function () {
+                ali.remove()
+            }
+        })
+        function fff() {
+            list.innerHTML = ''
+        }
+    </script>
+</body>
+
+</html>

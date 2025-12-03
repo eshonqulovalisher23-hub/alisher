@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=3, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+            width: 400px;
+            margin: 100px;
+            height: 100% auto;
+            background-color: aliceblue;
+
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aqua;
+        }
+             .att {
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            border-radius: 5px;
+            margin: 5px 0;
+            display: flex;
+            justify-content: left;
+            justify-content: right;
+            padding-bottom: 10px;
+            font-size: 20px;
+
+        }
+
+        input {
+            width: 300px;
+            height: 40px;
+
+        }
+
+        button {
+            height: 43px;
+            width: 42px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h1>Todo App</h1>
+        <input type="text" id="input" placeholder="App your  now todo">
+        <button onclick="add()" id="button">➕</button>
+        <ul class="list">
+            
+        </ul>
+    </section>
+    <script>
+        let input = document.getElementById("input")
+        let button = document.getElementById("button")
+        let list = document.getElementById("list")
+        function add() {
+            let narsa = input.value;
+            if (narsa === '')
+                alert("narsa kiriting")
+            return;
+            let ali = document.createElement('li')
+            ali.textContent = narsa
+            ali.className = 'att'
+            list.appendChild(ali)
+            input.value = ''
+            let div = document.createElement('div')
+
+            let abdu = document.createElement('button')
+            abdu.textContent = '🗑️'
+            abdu.style.background = 'none'
+            abdu.style.border = 'none'
+
+            ali.appendChild(abdu)
+
+            abdu.onclick = function () {
+                ali.remove()
+            }
+        }
+
+    </script>
+</body>
+
+</html>
